@@ -46,6 +46,16 @@ uses asciiflow.com but you could also use excalidraw.com, draw.io, or miro.com_
 │                              │
 │                              │
 │                              │
+└───────────┬──────────────────┘
+            │
+            │ owns a list of
+            ▼
+┌──────────────────────────────┐
+│ PhoneNumber:                 │
+│ -                            │
+│                              │
+│                              │
+│                              │
 └──────────────────────────────┘
 
 _Also design the interface of each class in more detail._
@@ -60,6 +70,18 @@ class Diary:
     def add(self, entry):
         # Params: entry - an instance of a DiaryEntry
         # Side effects: adds an instance of a DiaryEntry to the entries list
+
+    def all(self):
+        # Side effects: shows all diary entries
+
+    def find_best_entry_for_reading_time(self, wpm, minutes):
+        # Params:
+            # wpm (words per minute) - an int
+            # minutes (that user has) - an int
+        # Returns:
+            # an instance of DiaryEntry representing the entry that is closest to, 
+            # but not over, the length that the user could read in the minutes they 
+            # have available given their reading speed.
     
 class DiaryEntry:
 
@@ -67,6 +89,17 @@ class DiaryEntry:
         # Params:
             # title - a string
             # contents a string
+
+    def count_words(self):
+        # Returns how many words are in the contents
+
+class PhoneNumber:
+    # Child of Diary Entry
+
+class TaskList:
+
+class Task:
+    # Child of TaskList
 
 ```
 
